@@ -1,0 +1,26 @@
+# Gradle files
+.gradle/
+build/
+
+# Kotlin/Java compiled files
+*.class
+
+# Android Studio files
+*.iml
+.idea/
+local.properties
+.externalNativeBuild
+.cxx/
+captures/
+
+# Output files
+*.apk
+*.aar
+*.bundle
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Generated files
+/app/build/

@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">MAD_PROJECT1</string>
+    <string name="welcome_worker">Welcome worker</string>
+    <string name="productivity_redefined">Productivity redefined</string>
+    <string name="sign_in">Sign in</string>
+    <string name="email_label">Email</string>
+    <string name="email_hint">demo@email.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_btn">Login</string>
+    <string name="no_account">Don\'t have an Account ? </string>
+    <string name="sign_up">Sign up</string>
+
+    <!-- Dashboard strings -->
+    <string name="good_morning">Good morning, Peter!</string>
+    <string name="today_date">Today, 21 February 2021</string>
+    <string name="jakarta_indonesia">Jakarta, Indonesia</string>
+    <string name="feeling_today">How are you feeling today?</string>
+    <string name="start_working">Start Working</string>
+    <string name="today_events">Today Events</string>
+    <string name="albert_birthday">Albert\'s birthday</string>
+    <string name="event_time_1">08:00 am - 09:00 am</string>
+    <string name="meeting_jason">Meeting with Jason</string>
+    <string name="event_time_2">13:00 pm - 14:00 pm</string>
+    <string name="working_statistic">Working Statistic</string>
+    <string name="weekly">Weekly ▼</string>
+    <string name="add_action">Add new task</string>
+    <string name="hr_10">10 hr</string>
+    <string name="hr_8">8 hr</string>
+    <string name="hr_6">6 hr</string>
+    <string name="hr_4">4 hr</string>
+    <string name="hr_2">2 hr</string>
+    <string name="feb_21">21 Feb</string>
+    <string name="feb_22">22 Feb</string>
+    <string name="feb_23">23 Feb</string>
+    <string name="feb_24">24 Feb</string>
+    <string name="feb_25">25 Feb</string>
+
+    <string name="mood_great">😊</string>
+    <string name="mood_okay">😐</string>
+    <string name="mood_bad">☹️</string>
+    <string name="desc_great">Great</string>
+    <string name="desc_okay">Okay</string>
+    <string name="desc_bad">Bad</string>
+</resources>
